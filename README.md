@@ -1,5 +1,15 @@
 # komurasoft-blog-samples
 
+## Overview (English)
+
+This repository contains the code that accompanies [KomuraSoft's technical articles](https://comcomponent.com/en/blog/). Each sample folder documents how to run the example and what was verified.
+
+| Topic | Sample code | Article |
+| --- | --- | --- |
+| Proving image-processing bounds with Ada/SPARK | [Source](./ada-spark-image-processing-proof/) | [Read the article](https://comcomponent.com/en/blog/ada-spark-image-processing-proof/) |
+| Calling a C# Native AOT library from C/C++ | [Source](./csharp-native-aot-native-dll-from-c-cpp/) | [Read the article](https://comcomponent.com/en/blog/2026/03/12/003-csharp-native-aot-native-dll-from-c-cpp/) |
+| Calling a .NET 8 library from VBA with a COM type library | [Source](./dotnet8-dll-typed-vba-com-dscom-tlb/) | [Read the article](https://comcomponent.com/en/blog/2026/03/16/007-dotnet8-dll-typed-vba-com-dscom-tlb/) |
+
 [コムコンポーネント（KomuraSoft）のブログ](https://comcomponent.com/blog/)で紹介しているサンプルコードを置くリポジトリです。
 
 各フォルダが 1 つのブログ記事に対応しています。フォルダ直下の README に、対応する記事へのリンク・構成・実行方法・検証状態を記載しています。詳しい解説は各記事本文をご覧ください。
